@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Surprise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container" id="welcomeScreen">
+    <h1>POKÉMON universe</h1>
+    <h2> welcome...🫴pokemon trainer</h2>
+    <p>A New Adventure Begins!</p>
+    <button id="startButton">START GAME</button>
+</div>
+
+<div class="game-container" id="gameScreen" style="display: none;">
+    <h1>CHOOSE YOUR POKÉBALL</h1>
+
+    <div class="pokeball" id="pokeball">
+        <div class="pokeball-top"></div>
+        <div class="pokeball-middle">
+            <div class="pokeball-center"></div>
+        </div>
+        <div class="pokeball-bottom"></div>
+    </div>
+    <div id="pokemonReveal" style="display: none;">
+    <img id="pokemonImage" src="" alt="Your Pokémon">
+    <h2 id="pokemonName"></h2>
+    <p>MEET YOUR POKEMON PARTNER OF THE DAY !</p>
+    <button id="finishButton">FINISH ADVENTURE</button>
+    <div id="endScreen" style="display: none;">
+    <h1>THANKS FOR PLAYING!</h1>
+
+    <p>Your Pokémon adventure was magical!</p>
+
+    <p>Thanks for spending your time in Pokémon World for 2mins</p>
+
+    <h2>SEE YOU NEXT TIME!👋 ✨</h2>
+</div>
+</div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
